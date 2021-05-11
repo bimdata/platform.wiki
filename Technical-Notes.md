@@ -25,7 +25,7 @@ and [Vue i18n v9](https://vue-i18n.intlify.dev/) to manage internationalization.
 
 The [oidc-client](https://github.com/IdentityModel/oidc-client-js) package is used to manage authentication.
 
-It handle all the all the logic for [OAuth](https://oauth.net/2/) authentication process
+It handle all the logic for [OAuth 2.0](https://oauth.net/2/) authentication process
 with [Open ID Connect](https://openid.net/connect/).
 
 #### Uppy
@@ -39,4 +39,4 @@ and [@uppy/xhr-upload](https://www.npmjs.com/package/@uppy/xhr-upload) packages.
 
 [Mapbox](https://www.mapbox.com/) is the tool we use to handle maps and location on the platform.
 
-More specifically we use [mapbox-gl](https://www.npmjs.com/package/mapbox-gl) package.
+More specifically we use [mapbox-gl](https://www.npmjs.com/package/mapbox-gl) package to render maps.
