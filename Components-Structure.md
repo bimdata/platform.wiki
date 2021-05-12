@@ -6,7 +6,7 @@ On this page we'll discuss the way components are oragnized in the Vue applicati
 
 Here is a simplified schema of the overall components structure:
 
-[[/images/components-structur.png | Simplified component structure]]
+[[/images/components-structure.png | Simplified component structure]]
 
 Components can be grouped into 3 categories:
 
