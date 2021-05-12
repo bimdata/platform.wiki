@@ -12,3 +12,4 @@ Below is the table of content:
  * [Components Structure](Components-Structure)
  * [State Management & Routing](State-Management-&-Routing)
  * [Tests](Tests)
+ * [Cookbook](Cookbook)
