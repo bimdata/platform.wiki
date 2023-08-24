@@ -1,3 +1,0 @@
-# Platform development cookbook
-
-*(TODO)*
